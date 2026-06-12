@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="SpringWeb" />
+        <module name="HttpRest" />
+      </profile>
+      <profile name="Annotation profile for ValidationsAndExceptionHandling" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="ValidationsAndExceptionHandling" />
+      </profile>
+      <profile name="Annotation profile for PaginationAndSize" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.34/lombok-1.18.34.jar" />
+        </processorPath>
+        <module name="PaginationAndSize" />
+      </profile>
+      <profile name="Annotation profile for java-web-exercises" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="SpringBootTest" />
+        <module name="3-0-0-hello-spring-framework" />
+        <module name="0-0-1-welcome-to-java-web-exercises" />
+        <module name="3-3-0-enable-string-trimming" />
+        <module name="CRUDImpl" />
+        <module name="java-web-util" />
+        <module name="spring-framework-exercises-model" />
+        <module name="3-1-1-dispatcher-servlet-initializer" />
+        <module name="spring-framework-exercises-util" />
+        <module name="1-0-0-hello-network-socket" />
+        <module name="3-0-1-hello-spring-mvc" />
+        <module name="lesson-demo" />
+        <module name="2-0-1-hello-servlet-api" />
+        <module name="3-2-1-account-rest-api" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="CRUDImpl" options="-parameters" />
+      <module name="HttpRest" options="-parameters" />
+      <module name="PaginationAndSize" options="-parameters" />
+      <module name="SpringBootTest" options="-parameters" />
+      <module name="SpringWeb" options="-parameters" />
+      <module name="ValidationsAndExceptionHandling" options="-parameters" />
+    </option>
+  </component>
+</project>
